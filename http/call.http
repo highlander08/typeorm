@@ -1,0 +1,12 @@
+### Create User
+POST http://localhost:3000/users
+Content-Type: application/json
+Accept: application/json
+User-Agent: REST Client VSCode
+X-Request-ID: 123e4567-e89b-12d3-a456-426614174000
+X-API-KEY: my-secret-key
+
+{
+  "username": "Highlander",
+  "password": "Blessedhr10@5750"
+}
